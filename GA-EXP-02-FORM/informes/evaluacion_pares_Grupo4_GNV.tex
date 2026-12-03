@@ -1,0 +1,50 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{tabularx,array,booktabs,xcolor,colortbl}
+\usepackage{titlesec}
+\renewcommand{\arraystretch}{1.25}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+\setlength{\parskip}{5pt}
+\begin{document}
+{\Large\bfseries Informe de Evaluación de Pares - Exposición ISR-401}\\[2pt]
+\begin{tabularx}{\textwidth}{|>{\bfseries\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}X|>{\bfseries\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}X|}
+\hline
+Evaluador & Danela Dayana Arteaga Alava & Equipo del evaluador & Luis Paca · Roselyn Sánchez · Danela Arteaga \\ \hline
+Equipo evaluado & GRUPO 4: GNV (José Ignacio Gilces Carranza y Jonathan Javier Rivera Suárez) & Actividad & GA-SUM-02 (EXP-1) \\ \hline
+Tema de la exposición & Técnicas de Elicitación y Herramientas Automatizadas de Apoyo a la IR (Aplicación al Proyecto Fin de Curso: Sistema PVIA) & Fecha & 2 de diciembre de 2026 \\ \hline
+\end{tabularx}
+
+\vspace{4pt}
+\begin{tabularx}{\textwidth}{|c|>{\raggedright\arraybackslash}p{2.9cm}|c|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{D} & \textbf{Criterio} & \textbf{Nivel} & \textbf{Evidencia concreta observada} \\ \hline
+D1 & Cumplimiento de la guía & 4 & El equipo transmitió de forma correcta todos los componentes solicitados en la guía: expuso dos técnicas de elicitación (entrevista semiestructurada y observación directa), analizó dos herramientas automatizadas (ReqView Desktop v2.22.5 y Gemini Web), presentó una tabla comparativa, fundamentó su recomendación para el PFC PVIA y ejecutó la demostración en vivo. \\ \hline
+D2 & Fundamentación conceptual & 4 & Aplicaron los conceptos de Ingeniería de Requisitos conforme a la bibliografía e IEEE 29148:2018, formularon requisitos funcionales y no funcionales cuantificados y estructuraron especificaciones StRS y SRS. \\ \hline
+D3 & Desarrollo técnico & 4 & En la diapositiva 6 contrastaron ReqView y Gemini mediante 5 criterios medibles. Durante la demostración en vivo evidenciaron la auditoría humana sobre un fragmento real, corrigiendo la sustitución automática propuesta por la IA según la regla de negocio. \\ \hline
+D4 & Análisis crítico y recomendación & 4 & Justificaron la combinación híbrida (Entrevista + Observación y Gemini + ReqView) mediante dos razones ancladas en el contexto de PVIA. También identificaron el riesgo de alucinaciones y fuga de datos, mitigándolo mediante anonimización y cotejo manual contra las actas originales. \\ \hline
+D5 & Comunicación oral y visual & 4 & La exposición se desarrolló con fluidez, sin lectura textual de las láminas y con participación de ambos integrantes. Las diapositivas mostraron tipografía fácil de leer, diagramas claros y los expositores respondieron bien las preguntas realizadas. \\ \hline
+D6 & Fuentes y créditos & 4 & Presentaron la declaración transparente de uso de IA e incluyeron 8 referencias bibliográficas verificables en formato IEEE. \\ \hline
+
+\end{tabularx}
+
+\vspace{6pt}
+\textbf{Nota} = (10$\cdot$n1 + 20$\cdot$n2 + 15$\cdot$n3 + 20$\cdot$n4 + 25$\cdot$n5 + 10$\cdot$n6) / 4 $\times$ 10/100
+
+= (10$\cdot$4 + 20$\cdot$4 + 15$\cdot$4 + 20$\cdot$4 + 25$\cdot$4 + 10$\cdot$4) / 4 $\times$ 10/100
+
+= 400 / 4 $\times$ 10/100 = 100 $\times$ 0,1
+
+\textbf{Nota sugerida = 10,0 / 10}
+
+\textbf{Retroalimentación al equipo expositor}
+
+\textbf{Punto fuerte:} La integración práctica entre la extracción preliminar con Gemini y su posterior verificación y trazabilidad en ReqView Desktop v2.22.5 bajo plantillas ISO 29148 (StRS y SRS), demostrando con evidencia real cómo detectaron y corrigieron una alucinación de la IA frente a la regla de negocio del proyecto PVIA.
+
+\textbf{Aspecto a mejorar:} Ninguno.
+\end{document}

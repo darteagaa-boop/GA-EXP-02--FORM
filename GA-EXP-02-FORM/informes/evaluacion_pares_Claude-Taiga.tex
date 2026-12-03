@@ -1,0 +1,50 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{tabularx,array,booktabs,xcolor,colortbl}
+\usepackage{titlesec}
+\renewcommand{\arraystretch}{1.25}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+\setlength{\parskip}{5pt}
+\begin{document}
+{\Large\bfseries Informe de Evaluación de Pares - Exposición ISR-401}\\[2pt]
+\begin{tabularx}{\textwidth}{|>{\bfseries\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}X|>{\bfseries\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}X|}
+\hline
+Evaluador & Danela Dayana Arteaga Alava & Equipo del evaluador & Luis Paca · Roselyn Sánchez · Danela Arteaga \\ \hline
+Equipo evaluado & Equipo Claude + Taiga (Robinson Jeanpierre, Mell Chavarría y Allan Mendoza) & Actividad & GA-SUM-02 (EXP-1) \\ \hline
+Tema de la exposición & Técnicas de elicitación y herramientas de apoyo a la IR, PFC SGMC con Claude y Taiga & Fecha & 2 de diciembre de 2026 \\ \hline
+\end{tabularx}
+
+\vspace{4pt}
+\begin{tabularx}{\textwidth}{|c|>{\raggedright\arraybackslash}p{2.9cm}|c|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{D} & \textbf{Criterio} & \textbf{Nivel} & \textbf{Evidencia concreta observada} \\ \hline
+D1 & Cumplimiento de la guía & 4 & Cubrieron 2 técnicas (entrevista y observación) y 2 herramientas (Claude y Taiga) con una tabla de 5 criterios. Realizaron la demostración en vivo en 4 pasos sobre su PFC SGMC: enviaban prompts a Claude y agregaban los resultados a Taiga, verificando lo que habían generado. \\ \hline
+D2 & Fundamentación conceptual & 4 & Distinguen conocimiento explícito (entrevista) y tácito (observación), usan formato EARS, historias de usuario, épicas, backlog y MoSCoW, y apoyan las técnicas en IREB CPRE, Pohl y Wiegers y Beatty. Aclaran que Taiga no hace elicitación ni modelado formal. \\ \hline
+D3 & Desarrollo técnico & 3 & Tabla comparativa Claude vs. Taiga con 5 criterios: actividad de IR, madurez, costo y licencia, curva de aprendizaje y tratamiento de datos. \\ \hline
+D4 & Análisis y recomendación & 4 & Recomiendan entrevista + observación, Claude como apoyo y Taiga para el backlog, con 4 razones de su PFC: proceso encadenado de 6 etapas con 10 interesados, roles que deciden vs. roles que ejecutan rutinas, consentimiento y ley de datos personales. Reconocen limitaciones (alucinaciones, datos personales y reproducibilidad), cada una con mitigación. \\ \hline
+D5 & Comunicación oral y visual & 4 & Respondieron a las preguntas que se les realizaron y usaron bien las diapositivas: las empleaban como apoyo, leían un poco y explicaban mientras señalaban lo mencionado en ellas. \\ \hline
+D6 & Fuentes y créditos & 3 & Listan 9 fuentes, vistas en las diapositivas. \\ \hline
+
+\end{tabularx}
+
+\vspace{6pt}
+\textbf{Nota} = (10$\cdot$n1 + 20$\cdot$n2 + 15$\cdot$n3 + 20$\cdot$n4 + 25$\cdot$n5 + 10$\cdot$n6) / 4 $\times$ 10/100
+
+= (10$\cdot$4 + 20$\cdot$4 + 15$\cdot$3 + 20$\cdot$4 + 25$\cdot$4 + 10$\cdot$3) / 4 $\times$ 10/100
+
+= 375 / 4 $\times$ 10/100 = 93,75 $\times$ 0,1
+
+\textbf{Nota sugerida = 9,38 / 10}
+
+\textbf{Retroalimentación al equipo expositor}
+
+\textbf{Punto fuerte:} Su plan de demostración exige verificar cada requisito generado por Claude contra la transcripción y registrar cuántos se aceptaron, corrigieron y descartaron antes de cargarlos a Taiga como historias de usuario con prioridad MoSCoW y fuente por rol y sesión.
+
+\textbf{Aspecto a mejorar:} Completar con números reales de la corrida y mostrar en la diapositiva la versión y la fecha de uso de Claude y de Taiga, además de verificar los datos.
+\end{document}
